@@ -10,9 +10,9 @@
   "aboutTitle": "About AETHER",
   "aboutDesc": "Redefining digital retail through spatial 3D merchandising and architectural craftsmanship. Every piece is curated for timeless silhouette and modern utility.",
   "contactInfo": "Flagship Studio: Savar, Dhaka, Bangladesh\nSupport: support@aetherstudio.com\nHours: 10:00 AM – 10:00 PM",
-  "activeTheme": "Emerald Vault",
+  "activeTheme": "Champagne Atelier",
   "activeFont": "Fraunces Boutique",
-  "railLighting": "default",
+  "railLighting": "rim",
   "insideDeliveryCharge": 5,
   "outsideDeliveryCharge": 10,
   "freeShippingThreshold": 350,
@@ -290,5 +290,5 @@
       "reviews": []
     }
   ],
-  "_lastSyncedAt": 1797099310043
+  "_lastSyncedAt": 1797099356845
 }
