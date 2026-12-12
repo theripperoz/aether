@@ -10,8 +10,6 @@
   "aboutTitle": "About AETHER",
   "aboutDesc": "Redefining digital retail through spatial 3D merchandising and architectural craftsmanship. Every piece is curated for timeless silhouette and modern utility.",
   "contactInfo": "Flagship Studio: Savar, Dhaka, Bangladesh\nSupport: support@aetherstudio.com\nHours: 10:00 AM – 10:00 PM",
-  "adminUser": "Ripper",
-  "adminDigest": "9dbd3f8af09687e1",
   "activeTheme": "Emerald Vault",
   "activeFont": "Fraunces Boutique",
   "railLighting": "default",
@@ -265,38 +263,6 @@
       "reviews": []
     },
     {
-      "id": 1,
-      "name": "Cibeles Crimson Slip",
-      "price": 290,
-      "compareAtPrice": 350,
-      "stockQty": 1,
-      "pinned": true,
-      "category": "3D Rail",
-      "stockLabel": "LIMITED DROP",
-      "image": "https://pngimg.com/d/dress_PNG173.png",
-      "extraImages": [
-        "https://pngimg.com/d/dress_PNG162.png"
-      ],
-      "swatches": [
-        {
-          "name": "Crimson",
-          "hex": "#7f1d1d",
-          "img": "https://pngimg.com/d/dress_PNG173.png"
-        }
-      ],
-      "hasSizes": true,
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "showSizeGuide": true,
-      "color": "#7f1d1d",
-      "desc": "Bias-cut silk satin slip silhouette with fluid drape and minimalist suspension.",
-      "reviews": []
-    },
-    {
       "id": 2,
       "name": "Manto Noir Leather Tote",
       "price": 340,
@@ -324,18 +290,5 @@
       "reviews": []
     }
   ],
-  "orders": [
-    {
-      "orderId": "ORD-916226",
-      "date": "12/9/2026, 7:51:53 PM",
-      "customerName": "Issaa",
-      "phone": "0851566685",
-      "address": "Ggdthj ytgbnjki",
-      "message": "Pay: bKash (TrxID: Ytggbn344) · Zone: Inside Dhaka · 🎁 Gift Wrap",
-      "items": "Cibeles Crimson Slip [Crimson] (S) x1",
-      "total": 295,
-      "status": "Shipped"
-    }
-  ],
-  "_lastSyncedAt": 1796824350196
+  "_lastSyncedAt": 1797099197489
 }
