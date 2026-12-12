@@ -173,6 +173,31 @@
   ],
   "products": [
     {
+      "id": 1797100275261,
+      "name": "Lather EG0998",
+      "price": 1600,
+      "compareAtPrice": 0,
+      "stockQty": 10,
+      "pinned": false,
+      "category": "3D Rail",
+      "stockLabel": "LIMITED DROP",
+      "color": "#141414",
+      "swatches": [
+        {
+          "name": "Primary",
+          "hex": "#141414",
+          "img": "https://raw.githubusercontent.com/theripperoz/Aether/main/assets/products/1797100270196_f6ui_2406.webp"
+        }
+      ],
+      "image": "https://raw.githubusercontent.com/theripperoz/Aether/main/assets/products/1797100270196_f6ui_2406.webp",
+      "extraImages": [],
+      "hasSizes": false,
+      "sizes": [],
+      "showSizeGuide": false,
+      "desc": "Limited spatial collection piece.",
+      "reviews": []
+    },
+    {
       "id": 1796824238309,
       "name": "Leather bag",
       "price": 310,
@@ -290,5 +315,5 @@
       "reviews": []
     }
   ],
-  "_lastSyncedAt": 1797100177975
+  "_lastSyncedAt": 1797100275261
 }
