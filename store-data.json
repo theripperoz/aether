@@ -173,6 +173,31 @@
   ],
   "products": [
     {
+      "id": 1797100354521,
+      "name": "Bag OG989",
+      "price": 2200,
+      "compareAtPrice": 0,
+      "stockQty": 10,
+      "pinned": false,
+      "category": "3D Rail",
+      "stockLabel": "LIMITED DROP",
+      "color": "#141414",
+      "swatches": [
+        {
+          "name": "Primary",
+          "hex": "#141414",
+          "img": "https://raw.githubusercontent.com/theripperoz/Aether/main/assets/products/1797100349353_hn07_2404.webp"
+        }
+      ],
+      "image": "https://raw.githubusercontent.com/theripperoz/Aether/main/assets/products/1797100349353_hn07_2404.webp",
+      "extraImages": [],
+      "hasSizes": false,
+      "sizes": [],
+      "showSizeGuide": false,
+      "desc": "Limited spatial collection piece.",
+      "reviews": []
+    },
+    {
       "id": 1797100275261,
       "name": "Lather EG0998",
       "price": 1600,
@@ -315,5 +340,5 @@
       "reviews": []
     }
   ],
-  "_lastSyncedAt": 1797100275261
+  "_lastSyncedAt": 1797100354521
 }
