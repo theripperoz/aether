@@ -173,31 +173,6 @@
   ],
   "products": [
     {
-      "id": 1797099739148,
-      "name": "Lather EG0998",
-      "price": 1300,
-      "compareAtPrice": 0,
-      "stockQty": 10,
-      "pinned": false,
-      "category": "3D Rail",
-      "stockLabel": "LIMITED DROP",
-      "color": "#ede5ca",
-      "swatches": [
-        {
-          "name": "Primary",
-          "hex": "#ede5ca",
-          "img": "https://www.vecteezy.com/png/48093551-high-quality-realistic-bag-isolated-on-transparent-background-for-mockup"
-        }
-      ],
-      "image": "https://www.vecteezy.com/png/48093551-high-quality-realistic-bag-isolated-on-transparent-background-for-mockup",
-      "extraImages": [],
-      "hasSizes": false,
-      "sizes": [],
-      "showSizeGuide": false,
-      "desc": "Limited spatial collection piece.",
-      "reviews": []
-    },
-    {
       "id": 1796824238309,
       "name": "Leather bag",
       "price": 310,
@@ -315,5 +290,5 @@
       "reviews": []
     }
   ],
-  "_lastSyncedAt": 1797099739148
+  "_lastSyncedAt": 1797100177975
 }
